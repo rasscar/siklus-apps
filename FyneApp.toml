@@ -1,0 +1,8 @@
+Website = "https://siklus.app"
+
+[Details]
+Icon = "icon.png"
+Name = "SIKLUS"
+ID = "com.siklus.app"
+Version = "1.0.0"
+Build = 1
